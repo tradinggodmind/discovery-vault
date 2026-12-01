@@ -1,11 +1,12 @@
 # Discovery Vault — Studio Edition
 
-An original, single-page, non-transactional design preview for the independent Discovery Vault reference guide.
+Live, independent GTA VI story-mode reference guide storefront, hosted on Cloudflare Workers Static Assets.
 
-- Open `index.html` in a modern browser, or serve this directory as a static site.
-- The fictional studio artwork is original. No third-party game artwork or proprietary fonts are bundled; Apple devices use their native system typeface, with standard system fallbacks.
-- Scroll through the pinned chapter showcase, try the interactive seven-entry sample, and explore the product breakdown.
-- The public preview is noindex, does not collect any personal or payment data, has no live checkout, and does not include the paid guide/ZIP.
-- For an actual commercial launch, deploy to a commerce-compatible web host and connect the verified Selar product checkout; GitHub Pages has restrictions on commercial storefronts.
+- Production branch: `cloudflare-live`. The original `main` branch remains the non-transactional GitHub Pages design preview.
+- Live sales page: https://gta-6-discovery-vault.rafyzywork.workers.dev/
+- The three purchase buttons link directly to the seller-provided, verified Selar Quick Checkout for the downloadable bundle: https://selar.com/7kubw101og?quickcheckout=1
+- The page shows the USD price observed on 1 December 2026 (US$15.37) as an estimate; the actual local-currency total is handled by Selar. The Selar listing, currency settings and price were not changed.
+- Static artwork, styling, the seven-entry sample, animation and interaction logic are retained. No paid guide or ZIP is hosted in this repository, and no payment or customer details are collected by the page itself.
+- Deploy this branch only to a commerce-compatible host (Cloudflare), not GitHub Pages.
 
-The Discovery Vault guide is independent and unofficial, not affiliated with or endorsed by Rockstar Games or Take-Two.
+Independent and unofficial; not affiliated with or endorsed by Rockstar Games or Take-Two.
